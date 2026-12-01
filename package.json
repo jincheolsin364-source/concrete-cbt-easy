@@ -1,0 +1,24 @@
+{
+  "name": "concrete-cbt-easy",
+  "version": "1.0.0",
+  "description": "- **라이브 웹앱 (Vercel)**: https://concrete-cbt-easy.vercel.app/ - **수록 범위**: 2004~2021년 **32회차 · 2,560문제** (전 4과목: 재료 및 배합 · 제조/시험/품질관리 · 콘크리트의 시공 · 구조 및 유지관리)",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jincheolsin364-source/concrete-cbt-easy.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jincheolsin364-source/concrete-cbt-easy/issues"
+  },
+  "homepage": "https://github.com/jincheolsin364-source/concrete-cbt-easy#readme",
+  "dependencies": {
+    "@vercel/blob": "^2.9.0"
+  }
+}
